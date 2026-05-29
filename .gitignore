@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Model outputs
+checkpoints/
+models/
+weights/
+runs/
+logs/
+outputs/
+results/
+
+# Datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+
+# TensorBoard
+tensorboard/
+events.out.tfevents.*
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Hugging Face cache
+.huggingface/
+hf_cache/
+
+# Weights & Biases
+wandb/
+
+# PyTorch profiler
+*.pt.trace.json
+
+# Local experiments
+experiments/
+scratch/
